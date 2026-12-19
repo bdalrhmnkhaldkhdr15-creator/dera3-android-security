@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101d35">
+  <meta name="description" content="درع DERA3 — مشاركة موقع آمنة بموافقتك. تطبيق أندرويد أصلي.">
+  <title>DERA3 — درع هاتفك</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --navy: #101d35;
+      --blue: #2563eb;
+      --sky: #60a5fa;
+      --green: #16a36a;
+      --paper: #f5f8fc;
+      --muted: #64748b;
+      font-family: "Noto Sans Arabic", "Noto Sans", "Segoe UI", sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 28px 18px;
+      color: var(--navy);
+      background: radial-gradient(ellipse at 50% 0, #e1edff 0, var(--paper) 60%);
+    }
+    main {
+      width: min(100%, 560px);
+      padding: clamp(26px, 6vw, 48px);
+      border: 1px solid #e8edf4;
+      border-radius: 28px;
+      background: #fff;
+      box-shadow: 0 24px 70px #101d3517;
+      text-align: center;
+    }
+    .shield {
+      display: grid;
+      place-items: center;
+      width: 76px;
+      height: 76px;
+      margin: 0 auto 20px;
+      border-radius: 24px;
+      color: white;
+      background: var(--navy);
+      font-size: 38px;
+    }
+    h1 { margin: 0; font-size: clamp(28px, 7vw, 38px); }
+    h1 span { color: var(--blue); }
+    .tagline { margin: 12px 0 0; color: var(--muted); line-height: 1.8; }
+    .download {
+      display: block;
+      margin: 28px 0 12px;
+      padding: 15px 20px;
+      border-radius: 15px;
+      color: white;
+      background: var(--blue);
+      text-decoration: none;
+      font-weight: 700;
+    }
+    .download:focus-visible { outline: 3px solid var(--sky); outline-offset: 3px; }
+    .note {
+      padding: 15px;
+      border-radius: 14px;
+      color: #475569;
+      background: var(--paper);
+      font-size: 13px;
+      line-height: 1.8;
+      text-align: start;
+    }
+    .features { display: grid; gap: 10px; margin: 22px 0; text-align: start; }
+    .features div { padding: 12px 14px; border: 1px solid #e8edf4; border-radius: 13px; }
+    .features strong { color: var(--green); margin-inline-end: 8px; }
+    footer { margin-top: 20px; color: var(--muted); font-size: 12px; }
+    .en { display: block; margin-top: 6px; direction: ltr; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="shield" aria-hidden="true">⬡</div>
+    <h1>DERA3 <span>درع</span></h1>
+    <p class="tagline">هاتفك. أمانك. حمايتك.<br>مشاركة موقعك مع من تثق بهم — حين تطلب ذلك.</p>
+    <div class="features">
+      <div><strong>✓</strong>حتى 10 جهات موثوقة ومشفّرة على جهازك</div>
+      <div><strong>✓</strong>تحديد موقع واضح ومشاركة برسالة تراجعها بنفسك</div>
+      <div><strong>✓</strong>واجهة عربية وإنجليزية، مع وضع فاتح وداكن</div>
+    </div>
+    <a class="download" href="./downloads/dera3.apk" download>تنزيل تطبيق أندرويد</a>
+    <div class="note">
+      <strong>مهم:</strong> هذا تطبيق أندرويد أصلي. لا يستطيع تطبيق عادي قراءة محاولات رمز قفل الشاشة أو منع إطفاء الهاتف. لا تُرسل رسائل واتساب تلقائيًا؛ راجع كل رسالة وأرسلها بنفسك. حمّل التطبيق فقط إذا كنت تثق بمصدره، وسيطلب أندرويد تأكيد التثبيت.
+    </div>
+    <footer>
+      درع DERA3 · الإصدار 1.0.0
+      <span class="en">Your phone. Your security. Your protection.</span>
+    </footer>
+  </main>
+</body>
+</html>
